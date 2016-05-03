@@ -1,1 +1,0 @@
-This page will contain notes from major calls
